@@ -1,6 +1,6 @@
 ## Websocket/Fast API for Real-Time Updates
 
-* updates every 30 seconds, python and in-line js pseudo
+* updates every 30 seconds, python and in-line js pseudo w/fastapi
 ```
 from fastapi import FastAPI, WebSocket
 from datetime import datetime
